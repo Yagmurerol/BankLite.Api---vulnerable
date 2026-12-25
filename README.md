@@ -1,4 +1,7 @@
- 🛡️️ BankLite.Api – Secure Banking REST API & Security Audit
+> [!WARNING]
+> **Bu repo eğitim içindir ve bilerek güvenlik açığı içerir** (örneğin `GET /api/Accounts/user/{userId}` başkasının hesaplarını gösterir). Yayına almayın, gerçek veriyle kullanmayın. Güvenli sürüm ayrı bir repoda geliştiriliyor.
+
+🛡️️ BankLite.Api – Secure Banking REST API & Security Audit
 
 BankLite.Api is an enterprise-grade backend project developed with .NET 8 Web API, designed to implement digital banking workflows while analyzing, demonstrating, and remediating common web and API vulnerabilities. The project includes an end-to-end security audit and hands-on remediation addressing authentication bypasses, broken object-level authorization (BOLA), and SQL Injection risks.
 

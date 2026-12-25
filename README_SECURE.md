@@ -1,8 +1,11 @@
+> [!WARNING]
+> **Bu repo eğitim içindir ve bilerek güvenlik açığı içerir** (örneğin `GET /api/Accounts/user/{userId}` başkasının hesaplarını gösterir). Yayına almayın, gerçek veriyle kullanmayın. Güvenli sürüm ayrı bir repoda geliştiriliyor.
+
 # 🔒 BankLite API - Güvenli Versiyon
 
 ## 🎯 Güvenlik Güncellemesi Tamamlandı
 
-Bu proje, tüm bilinen güvenlik açıklarından arındırılmış ve production ortamına hazır hale getirilmiştir.
+Aşağıdaki liste, staj sırasında incelenip kapatılan açıkları anlatır. Projede bilerek bırakılmış açıklar vardır; yayına hazır değildir.
 
 ---
 
